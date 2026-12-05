@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- Token Radar — the board page.
+     A plain static page: no framework, no network. app.js builds the whole
+     board into the <main> below from the ../data.js this entry writes beside
+     it, so this file is only the shell: the mount point, the stylesheet, and
+     the two scripts, in load order. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<!-- Keyboard users jump straight past the (empty, script-filled) shell. -->
+<a class="skip" href="#board">Skip to the board</a>
+<!-- app.js renders here; aria-busy clears once the board is drawn. -->
+<main id="board" tabindex="-1" aria-busy="true"></main>
+<!-- Data first, then the renderer that consumes it. -->
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
